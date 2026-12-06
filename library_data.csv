@@ -1,0 +1,11 @@
+Book_ID,Book_Title,Category,Available_Copies,Issued_Copies
+101,Python Basics,Programming,5,2
+102,Data Science Handbook,Data Science,,3
+103,Machine Learning Guide,AI,4,
+104,Deep Learning Basics,AI,,2
+105,Statistics for Beginners,Mathematics,6,1
+106,Python for Data Analysis,Data Science,3,
+107,Database Management,Database,,4
+108,Artificial Intelligence,AI,2,3
+109,Linear Algebra,Mathematics,5,
+110,Web Development,Programming,,2
